@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloco de Notas </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Bloco de Notas Avançado </h1>
+    <p>Suas anotações são salvas automaticamente. A "Anotação Permanente" fica salva<br>para sempre, e o "Rascunho" apenas sessão</p>
+
+    <div class="notas-container">
+        <div class="bloco">
+            <h2>Anotação Permanente</h2>
+            <textarea id="permanente" placeholder="Digite aqui..."></textarea>
+            <button id="limpar-permanente">Limpar</button>
+            <p id="contador-caracteres">0 caracteres</p>
+        </div>
+
+        <div class="bloco">
+            <h2>Rascunho</h2>
+            <textarea id="rascunho" placeholder="Digite aqui..."></textarea>
+            <button id="limpar-rascunho">Limpar</button>
+        </div>
+    </div>
+
+    <button id="exportar-permanente">Exportar Anotação Permanente</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
